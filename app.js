@@ -1,9 +1,9 @@
 const $ = s => document.querySelector(s);
 const u = p => /^https?:\/\//.test(p) ? p : encodeURI(p);
 const TXT = {
-  de: { exp: 'Berufserfahrung', projects: 'Projekte', certs: 'Zertifikate, Auszeichnungen & Empfehlungsschreiben', navc: 'Zertifikate & Awards', all: 'Alle', search: 'Projekt suchen…', back: '← Zurück', report: 'Abschlussbericht', cad: 'CAD-Dateien', pres: 'Präsentation', code: 'Code ansehen', photos: 'Fotos', video: 'Video', videos: 'Videos', soon: 'Video folgt in Kürze', cv: 'Lebenslauf herunterladen', none: 'Keine Ergebnisse', hi: 'Hallo, ich bin', empty: 'Zertifikate und Empfehlungsschreiben folgen in Kürze.', open: 'Öffnen', cert: 'Zertifikat', award: 'Auszeichnung', letter: 'Empfehlungsschreiben', studio: 'Studio-5000-Projekt herunterladen', ladder: 'Ladder-Diagramm (PDF)', emulate: 'Emulate-3D-Datei herunterladen', solidworks: 'CAD-Dateien' },
-  en: { exp: 'Work Experience', projects: 'Projects', certs: 'Certifications, Awards & Recommendation Letters', navc: 'Certifications & Awards', all: 'All', search: 'Search projects…', back: '← Back', report: 'Final report', cad: 'CAD files', pres: 'Presentation', code: 'View code', photos: 'Photos', video: 'Video', videos: 'Videos', soon: 'Video coming soon', cv: 'Download CV', none: 'No results', hi: "Hi, I'm", empty: 'Certificates and recommendation letters coming soon.', open: 'Open', cert: 'Certificate', award: 'Award', letter: 'Recommendation letter', studio: 'Download Studio 5000 project', ladder: 'Ladder diagram (PDF)', emulate: 'Download Emulate 3D file', solidworks: 'CAD files' },
-  es: { exp: 'Experiencia laboral', projects: 'Proyectos', certs: 'Certificaciones, reconocimientos y cartas de recomendación', navc: 'Certificaciones y reconocimientos', all: 'Todos', search: 'Buscar proyecto…', back: '← Volver', report: 'Reporte final', cad: 'Archivos CAD', pres: 'Presentación', code: 'Ver código', photos: 'Fotos', video: 'Video', videos: 'Videos', soon: 'Video próximamente', cv: 'Descargar CV', none: 'Sin resultados', hi: 'Hola, soy', empty: 'Certificados y cartas de recomendación próximamente.', open: 'Abrir', cert: 'Certificado', award: 'Reconocimiento', letter: 'Carta de recomendación', studio: 'Descargar proyecto de Studio 5000', ladder: 'Ladder de Studio 5000 (PDF)', emulate: 'Descargar archivo de Emulate 3D', solidworks: 'Archivos CAD' }
+  de: { exp: 'Berufserfahrung', projects: 'Projekte', certs: 'Zertifikate, Auszeichnungen & Empfehlungsschreiben', navc: 'Zertifikate & Awards', all: 'Alle', search: 'Projekt suchen…', back: '← Zurück', report: 'Abschlussbericht', cad: 'CAD-Dateien', pres: 'Präsentation', code: 'Code ansehen', photos: 'Fotos', video: 'Video', videos: 'Videos', soon: 'Video folgt in Kürze', cv: 'Lebenslauf herunterladen', none: 'Keine Ergebnisse', hi: 'Hallo, ich bin', empty: 'Zertifikate und Empfehlungsschreiben folgen in Kürze.', open: 'Öffnen', cert: 'Zertifikat', award: 'Auszeichnung', letter: 'Empfehlungsschreiben', studio: 'Studio-5000-Projekt herunterladen', ladder: 'Ladder-Diagramm (PDF)', emulate: 'Emulate-3D-Datei herunterladen', solidworks: 'CAD-Dateien', mail: 'E-Mail', hl: 'Code-Highlights' },
+  en: { exp: 'Work Experience', projects: 'Projects', certs: 'Certifications, Awards & Recommendation Letters', navc: 'Certifications & Awards', all: 'All', search: 'Search projects…', back: '← Back', report: 'Final report', cad: 'CAD files', pres: 'Presentation', code: 'View code', photos: 'Photos', video: 'Video', videos: 'Videos', soon: 'Video coming soon', cv: 'Download CV', none: 'No results', hi: "Hi, I'm", empty: 'Certificates and recommendation letters coming soon.', open: 'Open', cert: 'Certificate', award: 'Award', letter: 'Recommendation letter', studio: 'Download Studio 5000 project', ladder: 'Ladder diagram (PDF)', emulate: 'Download Emulate 3D file', solidworks: 'CAD files', mail: 'Email', hl: 'Code highlights' },
+  es: { exp: 'Experiencia laboral', projects: 'Proyectos', certs: 'Certificaciones, reconocimientos y cartas de recomendación', navc: 'Certificaciones y reconocimientos', all: 'Todos', search: 'Buscar proyecto…', back: '← Volver', report: 'Reporte final', cad: 'Archivos CAD', pres: 'Presentación', code: 'Ver código', photos: 'Fotos', video: 'Video', videos: 'Videos', soon: 'Video próximamente', cv: 'Descargar CV', none: 'Sin resultados', hi: 'Hola, soy', empty: 'Certificados y cartas de recomendación próximamente.', open: 'Abrir', cert: 'Certificado', award: 'Reconocimiento', letter: 'Carta de recomendación', studio: 'Descargar proyecto de Studio 5000', ladder: 'Ladder de Studio 5000 (PDF)', emulate: 'Descargar archivo de Emulate 3D', solidworks: 'Archivos CAD', mail: 'Correo', hl: 'Código destacado' }
 };
 let DATA, lang = localStorage.getItem('lang') || 'de', tag = null, q = '', pendingScroll = null;
 const t = k => TXT[lang][k];
@@ -21,10 +21,13 @@ async function init() {
     return;
   }
   document.querySelectorAll('.langs button').forEach(b => b.onclick = () => { lang = b.dataset.l; localStorage.setItem('lang', lang); render(); });
-  document.querySelectorAll('nav a[data-s]').forEach(a => a.onclick = () => {
-    pendingScroll = a.dataset.s;
-    if (location.hash.length > 2) return; // hashchange will render
-    setTimeout(() => { render(); }, 0);
+  const nav = $('.nav'), menu = $('#menu');
+  menu.onclick = () => { const o = nav.classList.toggle('open'); menu.setAttribute('aria-expanded', o); };
+  document.querySelectorAll('nav a[data-s]').forEach(a => a.onclick = e => {
+    e.preventDefault();
+    nav.classList.remove('open'); menu.setAttribute('aria-expanded', false);
+    if (location.hash.startsWith('#/p/')) { pendingScroll = a.dataset.s; location.hash = '#/'; return; }
+    const el = document.getElementById(a.dataset.s); el && el.scrollIntoView({ behavior: 'smooth' });
   });
   window.addEventListener('hashchange', () => { if (!pendingScroll) window.scrollTo(0, 0); render(); });
   render();
@@ -51,7 +54,9 @@ function home() {
       <p style="margin:0;color:var(--ac)">${t('hi')}</p>
       <h1><em>${P.name}</em></h1>
       <p><strong>${P.role[lang]}</strong><br>${P.bio[lang]}</p>
+      ${P.seeking ? `<div><span class="seek">${P.seeking[lang]}</span></div>` : ''}
       <a class="btn p" href="${u(cvFile(P))}" target="_blank">${t('cv')}</a>
+      ${P.email ? `<a class="btn" href="mailto:${P.email}">✉ ${t('mail')}</a>` : ''}
       <a class="btn" href="${P.linkedin}" target="_blank">LinkedIn</a>
       <a class="btn" href="${P.github}" target="_blank">GitHub</a>
     </div>
@@ -136,6 +141,7 @@ function detail(p) {
       ${p.cad ? `<a class="btn" href="${p.cad}" target="_blank">${t('cad')}</a>` : ''}
       ${(p.downloads || []).map(d => `<a class="btn" href="${u(d.file)}" ${d.download ? 'download' : 'target="_blank"'}>${t(d.k)}</a>`).join('')}
     </div>
+    ${p.codeHighlights ? `<h2>${t('hl')}</h2><div class="hl">${p.codeHighlights.map(h => `<a href="${h.url}" target="_blank"><b>${h.title[lang]}</b><code>${h.file}</code><small>${h.text[lang]}</small></a>`).join('')}</div>` : ''}
     <h2>${vids.length > 1 ? t('videos') : t('video')}</h2>${vid}
     <h2>${t('photos')}</h2>
     <div class="gal">${p.photos.map(f => `<a href="${u(f)}" target="_blank"><img loading="lazy" src="${u(f)}" alt=""></a>`).join('')}</div>
