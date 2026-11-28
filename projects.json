@@ -18,6 +18,12 @@
    "de": "Mexikaner, Student der Mechatronik am Tec de Monterrey, derzeit im Doppelabschluss Smart Automation an der Hochschule Harz. DHIK/DAAD-Stipendiat. Meine Schwerpunkte: Robotik, Automatisierung, Embedded Systems, Regelungstechnik und KI.",
    "en": "Mexican Mechatronics student at Tec de Monterrey, currently pursuing a double degree in Smart Automation at Hochschule Harz. DHIK/DAAD Scholarship Recipient. My focus: robotics, automation, embedded systems, control and AI.",
    "es": "Mexicano, estudiante de Mecatrónica en el Tec de Monterrey, actualmente en una doble titulación en Smart Automation en la Hochschule Harz. Becario del programa DHIK/DAAD. Me enfoco en robótica, automatización, sistemas embebidos, control e IA."
+  },
+  "email": "paul.16rdzp@gmail.com",
+  "seeking": {
+   "de": "Suche ein Praktikum mit Abschlussarbeit in Deutschland · verfügbar Februar – Juli 2027 · Automatisierung, Elektronik oder Robotik",
+   "en": "Seeking an internship with thesis in Germany · available February – July 2027 · automation, electronics or robotics",
+   "es": "Busco prácticas con tesis en Alemania · disponible de febrero a julio de 2027 · automatización, electrónica o robótica"
   }
  },
  "tagNames": {
@@ -31,10 +37,10 @@
    "en": "Mechatronics",
    "es": "Mecatrónica"
   },
-  "DigitalTwin": { 
-   "de": "Digitaler Zwilling", 
-   "en": "Digital twin", 
-   "es": "Gemelo digital" 
+  "DigitalTwin": {
+   "de": "Digitaler Zwilling",
+   "en": "Digital twin",
+   "es": "Gemelo digital"
   },
   "FuzzyControl": {
    "de": "Fuzzy-Regelung",
@@ -103,75 +109,78 @@
   }
  },
  "certifications": [
-    {
-      "type": "certificate",
-      "title": {
-        "de": "Goethe-Zertifikat B2",
-        "en": "Goethe Certificate B2",
-        "es": "Certificado Goethe B2"
-      },
-      "issuer": "Goethe-Institut",
-      "date": "2026",
-      "file": "assets/certificates/GOETHE-ZERTIFIKAT B2.pdf"
-    },
-    {
-      "type": "certificate",
-      "title": {
-        "de": "TOEFL ITP-Ergebnisbericht",
-        "en": "TOEFL ITP Score Report",
-        "es": "Informe de resultados del TOEFL ITP"
-      },
-      "issuer": "TOEFL ITP",
-      "date": "2025",
-      "file": "assets/certificates/TOEFL ITP Score Report.pdf"
-    },
-    {
-      "type": "certificate",
-      "title": {
-        "de": "Industrial Networking Essentials",
-        "en": "Industrial Networking Essentials",
-        "es": "Industrial Networking Essentials"
-      },
-      "issuer": "Rockwell Automation & Cisco",
-      "file": "assets/certificates/Industrial_Networking_Essentials_certificate_Rockwell+CISCO.pdf"
-    },
-    {
-      "type": "award",
-      "title": {
-        "de": "Herausragender Student – LIFE",
-        "en": "Outstanding Student – LIFE",
-        "es": "Alumno destacado LIFE"
-      },
-      "issuer": "LIFE",
-      "file": "assets/certificates/Alumno destacado LIFE.pdf"
-    },
-    {
-      "type": "award",
-      "title": {
-        "de": "Bronzemedaille – ISSSP SpaceMakers",
-        "en": "Bronze Medal – ISSSP SpaceMakers",
-        "es": "Medalla de bronce – ISSSP SpaceMakers"
-      },
-      "issuer": "ISSSP International Nano-Satellite Competition, Hongkong",
-      "date": "2024",
-      "note": {
-        "de": "Teamteilnahme im ersten Studienjahr; Beitrag im Bereich mechanisches Design.",
-        "en": "Team participation in my first year of studies; contribution to the mechanical design.",
-        "es": "Participación en equipo en mi primer año de carrera; apoyo en el diseño mecánico."
-      },
-      "file": "assets/certificates/Jose Rodriguez-Bronze Medal ISSSP SpaceMakers.jpg"
-    },
-    {
-      "type": "letter",
-      "title": {
-        "de": "Empfehlungsschreiben",
-        "en": "Recommendation letter",
-        "es": "Carta de recomendación"
-      },
-      "issuer": "Nemak R&D Director Dr. José Talamantes Silva",
-      "file": "assets/certificates/letter_of_recommendation_jose_pablo (JTSilva).pdf"
-    }
-  ],
+  {
+   "type": "certificate",
+   "title": {
+    "de": "Goethe-Zertifikat B2",
+    "en": "Goethe Certificate B2",
+    "es": "Certificado Goethe B2"
+   },
+   "issuer": "Goethe-Institut",
+   "date": "2026",
+   "file": "assets/certificates/GOETHE-ZERTIFIKAT B2.pdf"
+  },
+  {
+   "type": "certificate",
+   "title": {
+    "de": "TOEFL ITP-Ergebnisbericht",
+    "en": "TOEFL ITP Score Report",
+    "es": "Informe de resultados del TOEFL ITP"
+   },
+   "issuer": "TOEFL ITP",
+   "date": "2025",
+   "file": "assets/certificates/TOEFL ITP Score Report.pdf"
+  },
+  {
+   "type": "certificate",
+   "title": {
+    "de": "Industrial Networking Essentials",
+    "en": "Industrial Networking Essentials",
+    "es": "Industrial Networking Essentials"
+   },
+   "issuer": "Rockwell Automation & Cisco",
+   "file": "assets/certificates/Industrial_Networking_Essentials_certificate_Rockwell+CISCO.pdf",
+   "date": "2026"
+  },
+  {
+   "type": "award",
+   "title": {
+    "de": "Herausragender Student – LIFE",
+    "en": "Outstanding Student – LIFE",
+    "es": "Alumno destacado LIFE"
+   },
+   "issuer": "LIFE",
+   "file": "assets/certificates/Alumno destacado LIFE.pdf",
+   "date": "2025"
+  },
+  {
+   "type": "award",
+   "title": {
+    "de": "Bronzemedaille – ISSSP SpaceMakers",
+    "en": "Bronze Medal – ISSSP SpaceMakers",
+    "es": "Medalla de bronce – ISSSP SpaceMakers"
+   },
+   "issuer": "ISSSP International Nano-Satellite Competition, Hongkong",
+   "date": "2024",
+   "note": {
+    "de": "Teamteilnahme im ersten Studienjahr; Beitrag im Bereich mechanisches Design.",
+    "en": "Team participation in my first year of studies; contribution to the mechanical design.",
+    "es": "Participación en equipo en mi primer año de carrera; apoyo en el diseño mecánico."
+   },
+   "file": "assets/certificates/Jose Rodriguez-Bronze Medal ISSSP SpaceMakers.jpg"
+  },
+  {
+   "type": "letter",
+   "title": {
+    "de": "Empfehlungsschreiben",
+    "en": "Recommendation letter",
+    "es": "Carta de recomendación"
+   },
+   "issuer": "Nemak R&D Director Dr. José Talamantes Silva",
+   "file": "assets/certificates/letter_of_recommendation_jose_pablo (JTSilva).pdf",
+   "date": "2026"
+  }
+ ],
  "projects": [
   {
    "id": "rockwell-automated-manufacturing-cell",
@@ -187,9 +196,9 @@
     "es": "Automatización de una celda de manufactura con PLCs, PLC de seguridad, EtherNet/IP, robots FANUC y visión Cognex."
    },
    "long": {
-    "de": "Entstanden im Kurs Manufacturing Systems Automation am Tecnológico de Monterrey in Zusammenarbeit mit Rockwell Automation. Mehrere Teams koordinierten Compact-GuardLogix-Prozess-SPS, eine GuardLogix-Sicherheitssteuerung, EtherNet/IP, Förderbänder, Pneumatik, FANUC-Roboter und Cognex-Bildverarbeitung zu einem sicheren, validierten Produktionsablauf für Transport, Montage und Prüfung eines Bauteils.",
-    "en": "Developed in the Manufacturing Systems Automation course at Tecnológico de Monterrey together with Rockwell Automation. Several teams coordinated Compact GuardLogix process PLCs, a GuardLogix safety PLC, EtherNet/IP networking, conveyors, pneumatics, FANUC robots and Cognex vision into one safe, validated production sequence for transporting, assembling and inspecting a component.",
-    "es": "Desarrollado en el curso Manufacturing Systems Automation del Tecnológico de Monterrey junto con Rockwell Automation. Varios equipos coordinaron PLCs de proceso Compact GuardLogix, un PLC de seguridad GuardLogix, red EtherNet/IP, bandas transportadoras, neumática, robots FANUC y visión Cognex en una secuencia de producción segura y validada para transportar, ensamblar e inspeccionar una pieza."
+    "de": "Entstanden im Kurs Manufacturing Systems Automation am Tecnológico de Monterrey in Zusammenarbeit mit Rockwell Automation. Mehrere Teams automatisierten gemeinsam eine komplette Fertigungszelle, die ein Bauteil transportiert, montiert und prüft – mit SPS, Robotern, Bildverarbeitung, Förderbändern und Pneumatik in einem sicheren, validierten Ablauf.\n\nDie Steuerung ist verteilt aufgebaut: Zwei Compact-GuardLogix-5069-L306ERS2-Steuerungen führen den Prozess. SPS 1 übernimmt die erste Stufe (Teilezuführung, Positionierung, Bildprüfung, Übergabe an den Roboter und Linienwechsel), SPS 2 den nachgelagerten Prozess (Förderband, Kamerapositionierung, Prüfung und Endübergabe). Beide sind als Zustandsautomaten mit Verriegelungen und Fehlerbehandlung programmiert. Eine eigene GuardLogix-1756-L73S-Sicherheitssteuerung überwacht Not-Halt, Schutzverriegelungen, Lichtvorhänge und Sicherheits-E/A getrennt von der Prozesslogik; nach jedem Sicherheitsereignis werden die Ausgänge abgeschaltet und ein manueller Reset ist vor dem Neustart erforderlich.\n\nAlle Komponenten kommunizieren über EtherNet/IP: POINT I/O und POINT Guard I/O, PowerFlex-525-Frequenzumrichter, ein FANUC-Roboter, der über Handshake-Signale synchronisiert wird (Teil bereit, Zyklusstart, Greifen, Montage, Fertigmeldung, Freigabe des Bereichs), und eine Cognex-Kamera, die von der SPS getriggert wird. Prozessvariablen für gefertigte, gute und schlechte Teile, Zykluszeit und Zeiten je Prozessschritt wurden für die SCADA-Überwachung vorbereitet. Die Tests bestätigten die Kommunikation der drei Steuerungen, den koordinierten Betrieb von Förderbändern und Roboter, die Einbindung der Bildverarbeitung und die korrekte Reaktion des Sicherheitssystems.",
+    "en": "Developed in the Manufacturing Systems Automation course at Tecnológico de Monterrey together with Rockwell Automation. Several teams jointly automated a complete production cell that transports, assembles and inspects a component, combining PLCs, robots, machine vision, conveyors and pneumatics into one safe, validated sequence.\n\nControl is distributed: two Compact GuardLogix 5069-L306ERS2 controllers run the process. PLC 1 handles the first stage (part feeding, positioning, vision inspection, transfer to the robot and line change), PLC 2 the downstream process (conveyor, camera positioning, inspection and final transfer). Both are programmed as state machines with interlocks and fault handling. A dedicated GuardLogix 1756-L73S safety controller supervises emergency stops, guard interlocks, light curtains and safety I/O separately from the process logic; after any safety event the outputs are disabled and a manual reset is required before restarting.\n\nAll components communicate over EtherNet/IP: POINT I/O and POINT Guard I/O, PowerFlex 525 drives, a FANUC robot synchronized through handshake signals (part ready, cycle start, pick, assembly, completion, safe clearance) and a Cognex camera triggered by the PLC. Process variables for completed, approved and rejected parts, cycle time and per-stage timing were prepared for SCADA monitoring. Testing confirmed communication between the three controllers, coordinated conveyor and robot operation, the vision integration and the correct response of the safety system.",
+    "es": "Desarrollado en el curso Manufacturing Systems Automation del Tecnológico de Monterrey junto con Rockwell Automation. Varios equipos automatizaron en conjunto una celda de manufactura completa que transporta, ensambla e inspecciona una pieza, combinando PLCs, robots, visión artificial, bandas transportadoras y neumática en una secuencia segura y validada.\n\nEl control es distribuido: dos controladores Compact GuardLogix 5069-L306ERS2 manejan el proceso. El PLC 1 se encarga de la primera etapa (alimentación de piezas, posicionamiento, inspección por visión, transferencia al robot y cambio de línea) y el PLC 2 del proceso posterior (banda, posicionamiento de la cámara, inspección y transferencia final). Ambos están programados como máquinas de estados con enclavamientos y manejo de fallas. Un controlador de seguridad GuardLogix 1756-L73S dedicado supervisa paros de emergencia, enclavamientos de guardas, cortinas de luz y E/S de seguridad por separado de la lógica de proceso; ante cualquier evento de seguridad se desactivan las salidas y se requiere un reset manual antes de reiniciar.\n\nTodos los componentes se comunican por EtherNet/IP: POINT I/O y POINT Guard I/O, variadores PowerFlex 525, un robot FANUC sincronizado mediante señales de handshake (pieza lista, inicio de ciclo, toma, ensamble, fin de ciclo, zona libre) y una cámara Cognex disparada por el PLC. Se prepararon variables de proceso para monitoreo SCADA: piezas producidas, aprobadas y rechazadas, tiempo de ciclo y tiempo por etapa. Las pruebas confirmaron la comunicación entre los tres controladores, la operación coordinada de bandas y robot, la integración de la visión y la respuesta correcta del sistema de seguridad."
    },
    "tags": [
     "PLC",
@@ -211,96 +220,115 @@
    "video": "GyAIFHSpy_4"
   },
   {
-  "id": "automated-color-sorting-digital-twin",
-  "title": {
+   "id": "automated-color-sorting-digital-twin",
+   "title": {
     "de": "Automatisierte Sortierlinie – Digitaler Zwilling & PackML",
     "en": "Automated Sorting Line – Digital Twin & PackML",
     "es": "Línea de clasificación automatizada – Gemelo digital y PackML"
-  },
-  "year": "2026",
-  "summary": {
+   },
+   "year": "2026",
+   "summary": {
     "de": "Förderband-Sortieranlage mit digitalem Zwilling in Emulate3D, virtueller SPS in Studio 5000 und FactoryTalk Logix Echo sowie PackML-Zustandsarchitektur.",
     "en": "Conveyor sorting line with an Emulate3D digital twin, a virtual PLC running Studio 5000 and FactoryTalk Logix Echo, and a PackML state-based architecture.",
     "es": "Línea de clasificación con banda transportadora, gemelo digital en Emulate3D, PLC virtual con Studio 5000 y FactoryTalk Logix Echo, y arquitectura de estados PackML."
-  },
-  "long": {
+   },
+   "long": {
     "de": "Entstanden im Kurs Automation Manufacturing Systems am Tecnológico de Monterrey (Mai 2026). Ziel war ein automatisiertes Materialhandhabungssystem, das Boxen nach ihrer zugeordneten Farbe auf sechs Ausgänge sortiert – vollständig in einer virtuellen Umgebung: ein digitaler Zwilling der Förderanlage in Rockwell Automation Emulate3D, gesteuert von einem Ladder-Logic-Programm in Studio 5000 Logix Designer, das auf einer virtuellen SPS in FactoryTalk Logix Echo läuft. Zwilling und Steuerung tauschen Sensorsignale, Betriebszustände und Aktorbefehle über EtherNet/IP aus.\n\nDie Farberkennung wird ohne physischen Farbsensor simuliert: Jede Box hat eine andere Höhe, die ein virtueller Distanzsensor misst. Die SPS vergleicht den Messwert mit LIM-Anweisungen mit definierten Bereichen und weist BoxType per MOV eine Ganzzahl zu (zum Beispiel 0,18–0,20 m für Grün und 0,20–0,22 m für Blau). Kollisionssensoren erkennen die Box an ihrer Station, der passende Stopper positioniert sie, und nach einer TON-Verzögerung schiebt der zugehörige Pneumatikzylinder sie zu ihrem Ausgang (Grün, Gelb, Rot, Blau, Violett, Orange). Ein CycleDone-Signal setzt die gespeicherten Bits mit OTU-Anweisungen zurück.\n\nDer Betriebsablauf folgt dem PackML-Standard (ANSI/ISA TR88.00.02-2015) mit Schwerpunkt auf dem Modus PRODUCTION und den Zuständen IDLE, STARTING, EXECUTE, COMPLETING, COMPLETE, RESETTING, STOPPED und ABORTED.\n\nHerausforderungen: die Synchronisation kurzer Sensorsignale (gelöst mit gespeicherten Bits und einem Zyklusende-Signal), Aktoren, die im Emulate3D-Modell wegen ihrer Ausrichtung in die Gegenrichtung reagierten (gelöst durch Trennung der internen Steuerlogik von den physischen Ausgängen und Invertierung auf der Ausgangsebene) sowie eine zuverlässige Kommunikation zwischen SPS und Zwilling (gelöst mit EtherNet/IP zwischen Emulate3D und Logix Echo). Die virtuelle Umgebung erlaubte es, den Steuerungsablauf ohne physische Förderanlage oder SPS-Hardware zu testen.",
     "en": "Developed in the Automation Manufacturing Systems course at Tecnológico de Monterrey (May 2026). The goal was an automated material-handling system that sorts boxes into six outputs according to their assigned colors, entirely in a virtual environment: a digital twin of the conveyor line in Rockwell Automation Emulate3D, controlled by a Ladder Logic program in Studio 5000 Logix Designer running on a virtual PLC in FactoryTalk Logix Echo. The twin and the controller exchange sensor signals, operating states and actuator commands over EtherNet/IP.\n\nColor detection is simulated without a physical color sensor: each box has a different height, which a virtual distance sensor measures. The PLC compares the measurement against defined ranges with LIM instructions and assigns an integer to BoxType with MOV (for example 0.18–0.20 m for green and 0.20–0.22 m for blue). Collision sensors then detect the box at its station, the matching stopper positions it, and after a TON delay the corresponding pneumatic piston pushes it to its output (green, yellow, red, blue, purple, orange). A CycleDone signal clears the latched bits with OTU instructions.\n\nThe operating sequence follows the PackML standard (ANSI/ISA TR88.00.02-2015), with emphasis on PRODUCTION mode and the states IDLE, STARTING, EXECUTE, COMPLETING, COMPLETE, RESETTING, STOPPED and ABORTED.\n\nChallenges: synchronizing momentary sensor signals (solved with latched bits and a cycle-completion signal), actuators that responded in the opposite direction in the Emulate3D model because of their orientation (solved by separating the internal control logic from the physical outputs and inverting at the output layer), and reliable PLC-to-twin communication (solved with EtherNet/IP between Emulate3D and Logix Echo). The virtual setup made it possible to test the control sequence without a physical conveyor or PLC hardware.",
     "es": "Desarrollado en el curso Automation Manufacturing Systems del Tecnológico de Monterrey (mayo 2026). El objetivo era un sistema automatizado de manejo de materiales que clasifica cajas en seis salidas según su color asignado, todo en un entorno virtual: un gemelo digital de la línea de transporte en Rockwell Automation Emulate3D, controlado por un programa en Ladder de Studio 5000 Logix Designer que corre en un PLC virtual con FactoryTalk Logix Echo. El gemelo y el controlador intercambian señales de sensores, estados de operación y comandos de actuadores por EtherNet/IP.\n\nLa detección de color se simula sin un sensor de color físico: cada caja tiene una altura distinta, que mide un sensor de distancia virtual. El PLC compara la medición con rangos definidos mediante instrucciones LIM y asigna un entero a BoxType con MOV (por ejemplo 0.18–0.20 m para verde y 0.20–0.22 m para azul). Después, sensores de colisión detectan la caja en su estación, el tope correspondiente la posiciona y, tras un retardo con TON, el pistón neumático correspondiente la empuja a su salida (verde, amarillo, rojo, azul, morado, naranja). Una señal CycleDone limpia los bits enclavados con instrucciones OTU.\n\nLa secuencia de operación sigue el estándar PackML (ANSI/ISA TR88.00.02-2015), con énfasis en el modo PRODUCTION y los estados IDLE, STARTING, EXECUTE, COMPLETING, COMPLETE, RESETTING, STOPPED y ABORTED.\n\nRetos: la sincronización de señales momentáneas de los sensores (resuelta con bits enclavados y una señal de fin de ciclo), actuadores que respondían en sentido contrario en el modelo de Emulate3D por su orientación (resuelto separando la lógica interna de las salidas físicas e invirtiendo en la capa de salida) y una comunicación confiable entre el PLC y el gemelo (resuelta con EtherNet/IP entre Emulate3D y Logix Echo). El entorno virtual permitió probar la secuencia de control sin una banda física ni hardware de PLC."
-  },
-  "tags": ["PLC", "Automation", "DigitalTwin", "Simulation"],
-  "cover": "projects/automated-color-sorting-digital-twin/photos/SortingLine.png",
-  "photos": [
+   },
+   "tags": [
+    "PLC",
+    "Automation",
+    "DigitalTwin",
+    "Simulation"
+   ],
+   "cover": "projects/automated-color-sorting-digital-twin/photos/SortingLine.png",
+   "photos": [
     "projects/automated-color-sorting-digital-twin/photos/SortingLine.png",
     "projects/automated-color-sorting-digital-twin/photos/Box Type detection Studio5000.png",
     "projects/automated-color-sorting-digital-twin/photos/Position Detection Studio5000.png",
     "projects/automated-color-sorting-digital-twin/photos/Plunger Activation Studio5000.png",
     "projects/automated-color-sorting-digital-twin/photos/InitalConditions and Loads Studio 5000.png",
     "projects/automated-color-sorting-digital-twin/photos/Restart Conditions Studio5000.png"
-  ],
-  "report": "projects/automated-color-sorting-digital-twin/final-report/Integración de Gemelo Digital y PackML en Sistema de Clasificación Automatizada.pdf",
-  "presentation": null,
-  "code": null,
-  "downloads": [
-    { "k": "studio", "file": "projects/automated-color-sorting-digital-twin/PLC/ProductSortingConveyor.ACD", "download": true },
-    { "k": "ladder", "file": "projects/automated-color-sorting-digital-twin/PLC/LadderProgrammProjectSortingLineFinal.pdf" },
-    { "k": "emulate", "file": "projects/automated-color-sorting-digital-twin/Emulate3D/Product Sorting Conveyor.demo3d", "download": true },
-    { "k": "solidworks", "file": "https://github.com/josepablo-hub/portfolio/tree/main/projects/automated-color-sorting-digital-twin/SolidWorks" }
-  ],
-  "video": "NXJkWqDec8U"
-},
+   ],
+   "report": "projects/automated-color-sorting-digital-twin/final-report/Integración de Gemelo Digital y PackML en Sistema de Clasificación Automatizada.pdf",
+   "presentation": null,
+   "code": null,
+   "downloads": [
+    {
+     "k": "studio",
+     "file": "projects/automated-color-sorting-digital-twin/PLC/ProductSortingConveyor.ACD",
+     "download": true
+    },
+    {
+     "k": "ladder",
+     "file": "projects/automated-color-sorting-digital-twin/PLC/LadderProgrammProjectSortingLineFinal.pdf"
+    },
+    {
+     "k": "emulate",
+     "file": "projects/automated-color-sorting-digital-twin/Emulate3D/Product Sorting Conveyor.demo3d",
+     "download": true
+    },
+    {
+     "k": "solidworks",
+     "file": "https://github.com/josepablo-hub/portfolio/tree/main/projects/automated-color-sorting-digital-twin/SolidWorks"
+    }
+   ],
+   "video": "NXJkWqDec8U"
+  },
   {
-    "id": "kemet-print-roll-handling-system",
-    "title": {
-      "de": "KEMET – Automatisches Rollenhandhabungssystem",
-      "en": "KEMET – Automated Print Roll Handling System",
-      "es": "KEMET – Sistema automatizado de manejo de rollos de impresión"
+   "id": "kemet-print-roll-handling-system",
+   "title": {
+    "de": "KEMET – Automatisches Rollenhandhabungssystem",
+    "en": "KEMET – Automated Print Roll Handling System",
+    "es": "KEMET – Sistema automatizado de manejo de rollos de impresión"
+   },
+   "year": "2025",
+   "summary": {
+    "de": "Mechanische Konstruktion, Strukturanalyse und Prototyp eines Handhabungssystems für bedruckte Materialrollen in der Kondensatorfertigung, dazu ein Bildverarbeitungssystem mit ESP32-CAM und OpenCV zur Prüfung der Drucke.",
+    "en": "Mechanical design, structural simulation and prototype of a handling system for printed material rolls used in capacitor manufacturing, plus an ESP32-CAM and OpenCV vision system to inspect the prints.",
+    "es": "Diseño mecánico, simulación estructural y prototipo de un sistema para manejar rollos de material impreso usados en la fabricación de capacitores, junto con un sistema de visión con ESP32-CAM y OpenCV para inspeccionar los prints."
+   },
+   "long": {
+    "de": "Entstanden im Kurs Materials Analysis and Manufacturing am Tecnológico de Monterrey als Industrie-Challenge mit KEMET. Ziel war ein System zur Handhabung der bedruckten Materialrollen aus der Kondensatorfertigung, das den manuellen Prüfaufwand verringert und hilft, Materialausschuss zu erkennen.\n\nDie mechanische Baugruppe wurde in SolidWorks über mehrere Iterationen entwickelt. Statische Strukturanalysen (FEM) zeigten Spannungskonzentrationen an Stützelementen und Verbindungen; diese wurden durch verstärkte Profile, bessere Stützen und eine angepasste Materialverteilung entschärft. Berücksichtigt wurden Lasten von bis zu 80 kg pro Stützarm. Das finale Konzept ist kompakter und an die vorhandene Anlage von KEMET angelehnt, mit Rollenaufnahmen und einem Spreizarm, der die Rollen sichert und stabilisiert.\n\nEin physischer Prototyp wurde gebaut, um Anordnung der Komponenten, mechanische Stabilität und allgemeine Funktion zu prüfen, bevor eine industrielle Fertigung in Betracht gezogen wird.\n\nZusätzlich wurde ein Bildverarbeitungssystem mit ESP32-CAM umgesetzt und getestet: Es nimmt Bilder der Druckmuster auf, die mit Python und OpenCV ausgewertet werden, um Muster zu analysieren, Drucke zu zählen und mögliche Druckfehler zu erkennen. Das System ist in den Videos unten dokumentiert (der Quellcode liegt nicht im Repository).\n\nTeamprojekt: Ich habe an allen drei Teilen mitgearbeitet – CAD-Konstruktion, Strukturanalyse und Bildverarbeitung –, mit Schwerpunkt auf CAD und Bildverarbeitung.",
+    "en": "Developed in the Materials Analysis and Manufacturing course at Tecnológico de Monterrey as an industry challenge with KEMET. The goal was a handling system for the printed material rolls used in capacitor manufacturing, to reduce manual inspection time and help identify material waste.\n\nThe mechanical assembly was designed in SolidWorks over several iterations. Static structural simulations (FEA) revealed stress concentrations around support elements and connections, which were addressed with reinforced profiles, improved supports and a better material distribution. The design considered loads of up to 80 kg per support arm. The final concept is more compact and inspired by KEMET's existing equipment, with roll supports and an expanding arm that secures and stabilizes the rolls.\n\nA physical prototype was built to evaluate component arrangement, mechanical stability and general operation before considering full-scale industrial manufacturing.\n\nA computer vision system was also implemented and tested with an ESP32-CAM: it captures images of the printed patterns, which are processed with Python and OpenCV to support pattern analysis, print counting and the identification of potential printing defects. It is documented in the videos below (the source code is not included in the repository).\n\nTeam project: I contributed to all three parts – CAD design, structural simulation and the vision system – mainly CAD and vision.",
+    "es": "Desarrollado en el curso Materials Analysis and Manufacturing del Tecnológico de Monterrey como reto industrial con KEMET. El objetivo era un sistema para manejar los rollos de material impreso usados en la fabricación de capacitores, que reduzca el tiempo de inspección manual y ayude a identificar desperdicio de material.\n\nEl ensamble mecánico se diseñó en SolidWorks en varias iteraciones. Las simulaciones estructurales estáticas (FEA) mostraron concentraciones de esfuerzo en los elementos de soporte y las uniones, que se atendieron con perfiles reforzados, mejores soportes y una distribución de material ajustada. El diseño consideró cargas de hasta 80 kg por brazo de soporte. El concepto final es más compacto e inspirado en el equipo existente de KEMET, con soportes para los rollos y un brazo expansivo que los sujeta y estabiliza.\n\nSe construyó un prototipo físico para evaluar la disposición de los componentes, la estabilidad mecánica y el funcionamiento general antes de considerar una fabricación industrial a escala.\n\nTambién se implementó y probó un sistema de visión por computadora con ESP32-CAM: captura imágenes de los patrones impresos, que se procesan con Python y OpenCV para apoyar el análisis de patrones, el conteo de prints y la identificación de posibles defectos de impresión. Está documentado en los videos de abajo (el código fuente no está incluido en el repositorio).\n\nProyecto en equipo: participé en las tres partes – diseño CAD, simulación estructural y visión –, principalmente en CAD y visión."
+   },
+   "tags": [
+    "CAD",
+    "Simulation",
+    "ComputerVision",
+    "Mechatronics"
+   ],
+   "cover": "projects/kemet-print-roll-handling-system/photos/mecanismo principal.jpeg",
+   "photos": [
+    "projects/kemet-print-roll-handling-system/photos/mecanismo principal.jpeg",
+    "projects/kemet-print-roll-handling-system/photos/vista prints.jpeg"
+   ],
+   "report": "projects/kemet-print-roll-handling-system/final-report/Reporte Final (Reto - KEMET).pdf",
+   "presentation": "projects/kemet-print-roll-handling-system/presentation/Contador Cover y Prints Presentación.pdf",
+   "code": null,
+   "cad": "https://github.com/josepablo-hub/portfolio/tree/main/projects/kemet-print-roll-handling-system/CAD",
+   "videos": [
+    {
+     "id": "0Vw67nCzcyI",
+     "title": {
+      "de": "Cover- & Print-Zähler: ESP32-CAM- und OpenCV-Bildverarbeitungssystem",
+      "en": "Cover & Prints Counter: ESP32-CAM and OpenCV Vision System",
+      "es": "Contador de covers y prints: sistema de visión con ESP32-CAM y OpenCV"
+     }
     },
-    "year": "2025",
-    "summary": {
-      "de": "Mechanische Konstruktion, Strukturanalyse und Prototyp eines Handhabungssystems für bedruckte Materialrollen in der Kondensatorfertigung, dazu ein Bildverarbeitungssystem mit ESP32-CAM und OpenCV zur Prüfung der Drucke.",
-      "en": "Mechanical design, structural simulation and prototype of a handling system for printed material rolls used in capacitor manufacturing, plus an ESP32-CAM and OpenCV vision system to inspect the prints.",
-      "es": "Diseño mecánico, simulación estructural y prototipo de un sistema para manejar rollos de material impreso usados en la fabricación de capacitores, junto con un sistema de visión con ESP32-CAM y OpenCV para inspeccionar los prints."
-    },
-    "long": {
-      "de": "Entstanden im Kurs Materials Analysis and Manufacturing am Tecnológico de Monterrey als Industrie-Challenge mit KEMET. Ziel war ein System zur Handhabung der bedruckten Materialrollen aus der Kondensatorfertigung, das den manuellen Prüfaufwand verringert und hilft, Materialausschuss zu erkennen.\n\nDie mechanische Baugruppe wurde in SolidWorks über mehrere Iterationen entwickelt. Statische Strukturanalysen (FEM) zeigten Spannungskonzentrationen an Stützelementen und Verbindungen; diese wurden durch verstärkte Profile, bessere Stützen und eine angepasste Materialverteilung entschärft. Berücksichtigt wurden Lasten von bis zu 80 kg pro Stützarm. Das finale Konzept ist kompakter und an die vorhandene Anlage von KEMET angelehnt, mit Rollenaufnahmen und einem Spreizarm, der die Rollen sichert und stabilisiert.\n\nEin physischer Prototyp wurde gebaut, um Anordnung der Komponenten, mechanische Stabilität und allgemeine Funktion zu prüfen, bevor eine industrielle Fertigung in Betracht gezogen wird.\n\nZusätzlich wurde ein Bildverarbeitungssystem mit ESP32-CAM umgesetzt und getestet: Es nimmt Bilder der Druckmuster auf, die mit Python und OpenCV ausgewertet werden, um Muster zu analysieren, Drucke zu zählen und mögliche Druckfehler zu erkennen. Das System ist in den Videos unten dokumentiert (der Quellcode liegt nicht im Repository).\n\nTeamprojekt: Ich habe an allen drei Teilen mitgearbeitet – CAD-Konstruktion, Strukturanalyse und Bildverarbeitung –, mit Schwerpunkt auf CAD und Bildverarbeitung.",
-      "en": "Developed in the Materials Analysis and Manufacturing course at Tecnológico de Monterrey as an industry challenge with KEMET. The goal was a handling system for the printed material rolls used in capacitor manufacturing, to reduce manual inspection time and help identify material waste.\n\nThe mechanical assembly was designed in SolidWorks over several iterations. Static structural simulations (FEA) revealed stress concentrations around support elements and connections, which were addressed with reinforced profiles, improved supports and a better material distribution. The design considered loads of up to 80 kg per support arm. The final concept is more compact and inspired by KEMET's existing equipment, with roll supports and an expanding arm that secures and stabilizes the rolls.\n\nA physical prototype was built to evaluate component arrangement, mechanical stability and general operation before considering full-scale industrial manufacturing.\n\nA computer vision system was also implemented and tested with an ESP32-CAM: it captures images of the printed patterns, which are processed with Python and OpenCV to support pattern analysis, print counting and the identification of potential printing defects. It is documented in the videos below (the source code is not included in the repository).\n\nTeam project: I contributed to all three parts – CAD design, structural simulation and the vision system – mainly CAD and vision.",
-      "es": "Desarrollado en el curso Materials Analysis and Manufacturing del Tecnológico de Monterrey como reto industrial con KEMET. El objetivo era un sistema para manejar los rollos de material impreso usados en la fabricación de capacitores, que reduzca el tiempo de inspección manual y ayude a identificar desperdicio de material.\n\nEl ensamble mecánico se diseñó en SolidWorks en varias iteraciones. Las simulaciones estructurales estáticas (FEA) mostraron concentraciones de esfuerzo en los elementos de soporte y las uniones, que se atendieron con perfiles reforzados, mejores soportes y una distribución de material ajustada. El diseño consideró cargas de hasta 80 kg por brazo de soporte. El concepto final es más compacto e inspirado en el equipo existente de KEMET, con soportes para los rollos y un brazo expansivo que los sujeta y estabiliza.\n\nSe construyó un prototipo físico para evaluar la disposición de los componentes, la estabilidad mecánica y el funcionamiento general antes de considerar una fabricación industrial a escala.\n\nTambién se implementó y probó un sistema de visión por computadora con ESP32-CAM: captura imágenes de los patrones impresos, que se procesan con Python y OpenCV para apoyar el análisis de patrones, el conteo de prints y la identificación de posibles defectos de impresión. Está documentado en los videos de abajo (el código fuente no está incluido en el repositorio).\n\nProyecto en equipo: participé en las tres partes – diseño CAD, simulación estructural y visión –, principalmente en CAD y visión."
-    },
-    "tags": [
-      "CAD",
-      "Simulation",
-      "ComputerVision",
-      "Mechatronics"
-    ],
-    "cover": "projects/kemet-print-roll-handling-system/photos/mecanismo principal.jpeg",
-    "photos": [
-      "projects/kemet-print-roll-handling-system/photos/mecanismo principal.jpeg",
-      "projects/kemet-print-roll-handling-system/photos/vista prints.jpeg"
-    ],
-    "report": "projects/kemet-print-roll-handling-system/final-report/Reporte Final (Reto - KEMET).pdf",
-    "presentation": "projects/kemet-print-roll-handling-system/presentation/Contador Cover y Prints Presentación.pdf",
-    "code": null,
-    "cad": "https://github.com/josepablo-hub/portfolio/tree/main/projects/kemet-print-roll-handling-system/CAD",
-    "videos": [
-      {
-        "id": "0Vw67nCzcyI",
-        "title": {
-          "de": "Cover- & Print-Zähler: ESP32-CAM- und OpenCV-Bildverarbeitungssystem",
-          "en": "Cover & Prints Counter: ESP32-CAM and OpenCV Vision System",
-          "es": "Contador de covers y prints: sistema de visión con ESP32-CAM y OpenCV"
-        }
-      },
-      {
-        "id": "j-0NCRBt9N8",
-        "title": {
-          "de": "CAD-Video",
-          "en": "CAD Video",
-          "es": "Video del CAD"
-        }
-      }
-    ],
-    "video": null
+    {
+     "id": "j-0NCRBt9N8",
+     "title": {
+      "de": "CAD-Video",
+      "en": "CAD Video",
+      "es": "Video del CAD"
+     }
+    }
+   ],
+   "video": null
   },
   {
    "id": "project-02-robotic-arm",
@@ -353,9 +381,9 @@
     "es": "Robot diferencial con fusión de sensores IMU, odometría y control difuso."
    },
    "long": {
-    "de": "Roboter mit Differentialantrieb auf einem STM32 NUCLEO-F103RB. Ein MPU9250-IMU mit Madgwick-Fusion schätzt die Ausrichtung, Radencoder liefern die Odometrie und ein Fuzzy-Regler passt die Motor-PWM im geschlossenen Regelkreis an. Ein Ultraschallsensor erkennt Hindernisse; über Bluetooth (HC-05) fährt er quadratische Bahnen von 3×3, 5×5 und 7×7 m.",
-    "en": "Differential-drive robot on an STM32 NUCLEO-F103RB. An MPU9250 IMU with Madgwick fusion estimates heading, wheel encoders provide odometry and a fuzzy-logic controller adjusts the motor PWM in closed loop. An ultrasonic sensor detects obstacles, and via Bluetooth (HC-05) it runs square paths of 3×3, 5×5 and 7×7 m.",
-    "es": "Robot diferencial sobre un STM32 NUCLEO-F103RB. Una IMU MPU9250 con fusión Madgwick estima la orientación, los encoders dan la odometría y un controlador difuso ajusta el PWM de los motores en lazo cerrado. Un sensor ultrasónico detecta obstáculos y por Bluetooth (HC-05) ejecuta trayectorias cuadradas de 3×3, 5×5 y 7×7 m."
+    "de": "Autonomer Roboter mit Differentialantrieb auf einem STM32 NUCLEO-F103RB, programmiert in C mit STM32CubeIDE und HAL. Ziel war eine präzise Navigation: geradeaus fahren trotz unterschiedlicher Motoren, vorgegebene Bahnen abfahren und vor Hindernissen anhalten.\n\nEin MPU9250 (Gyroskop, Beschleunigungssensor, Magnetometer) wird per I2C ausgelesen und beim Start automatisch kalibriert. Ein Madgwick-Filter fusioniert die Messungen in Quaternionen und liefert den Gierwinkel; Radencoder messen die zurückgelegte Strecke. Der Fuzzy-Regler wurde zuerst in MATLAB entworfen und dann von Hand in C umgesetzt: Eingänge sind der Geschwindigkeits- und der Richtungsfehler (mit einer schmalen Zugehörigkeitsfunktion um 0° für hohe Genauigkeit), je Motor eine Regelbasis mit 9 Regeln und Schwerpunkt-Defuzzifizierung auf ein PWM von 35–120. So regelt jeder Motor einzeln nach und gleicht Asymmetrien aus.\n\nEin HC-SR04-Ultraschallsensor stoppt den Roboter vor Hindernissen. Über Bluetooth (HC-05) wird er gesteuert: 1–10 m geradeaus, Quadrate von 3×3, 5×5 oder 7×7 m oder Stopp. Die Treiber für IMU, Sensorfusion, Fuzzy-Regelung, Kalibrierung und Ultraschall sind als eigene Module aufgebaut (siehe Code-Highlights).",
+    "en": "Autonomous differential-drive robot on an STM32 NUCLEO-F103RB, programmed in C with STM32CubeIDE and HAL. The goal was precise navigation: drive straight despite mismatched motors, follow predefined paths and stop before obstacles.\n\nAn MPU9250 (gyroscope, accelerometer, magnetometer) is read over I2C and calibrated automatically at start-up. A Madgwick filter fuses the measurements into a quaternion and provides the heading (yaw), while wheel encoders measure the distance travelled. The fuzzy controller was first designed in MATLAB and then implemented by hand in C: its inputs are the speed error and the heading error (with a narrow membership function around 0° for high precision), each motor has its own 9-rule base, and centroid defuzzification outputs a PWM of 35–120. Each motor is therefore corrected individually, compensating for asymmetries.\n\nAn HC-SR04 ultrasonic sensor stops the robot before obstacles. It is controlled over Bluetooth (HC-05): drive 1–10 m straight, run 3×3, 5×5 or 7×7 m squares, or stop. The drivers for the IMU, sensor fusion, fuzzy control, calibration and ultrasonic sensor are written as separate modules (see code highlights).",
+    "es": "Robot diferencial autónomo sobre un STM32 NUCLEO-F103RB, programado en C con STM32CubeIDE y HAL. El objetivo era una navegación precisa: avanzar en línea recta aunque los motores no sean iguales, seguir trayectorias predefinidas y detenerse ante obstáculos.\n\nUna MPU9250 (giroscopio, acelerómetro y magnetómetro) se lee por I2C y se calibra automáticamente al arrancar. Un filtro Madgwick fusiona las mediciones en un cuaternión y entrega la orientación (yaw), mientras los encoders miden la distancia recorrida. El controlador difuso se diseñó primero en MATLAB y luego se implementó a mano en C: sus entradas son el error de velocidad y el error de giro (con una función de pertenencia angosta alrededor de 0° para mayor precisión), cada motor tiene su propia base de 9 reglas y la defuzzificación por centroide entrega un PWM de 35 a 120. Así cada motor se corrige por separado y se compensan las asimetrías.\n\nUn sensor ultrasónico HC-SR04 detiene el robot antes de un obstáculo. Se controla por Bluetooth (HC-05): avanzar de 1 a 10 m, recorrer cuadrados de 3×3, 5×5 o 7×7 m o detenerse. Los drivers de la IMU, la fusión de sensores, el control difuso, la calibración y el ultrasonido están escritos como módulos propios (ver código destacado)."
    },
    "tags": [
     "STM32",
@@ -372,8 +400,66 @@
    ],
    "report": "projects/autonomous-mobile-robot-stm32/final-report/Reporte final Automatizacion.pdf",
    "presentation": "projects/autonomous-mobile-robot-stm32/presentation/AUTONOMOUS CAR.pdf",
-   "code": "https://github.com/josepablo-hub/portfolio/tree/main/projects/autonomous-mobile-robot-stm32/code",
-   "video": "EGjRUYz2kDU"
+   "code": "https://github.com/josepablo-hub/portfolio/tree/main/projects/autonomous-mobile-robot-stm32/code/Drivers",
+   "video": "EGjRUYz2kDU",
+   "codeHighlights": [
+    {
+     "title": {
+      "de": "Fuzzy-Regler",
+      "en": "Fuzzy controller",
+      "es": "Controlador difuso"
+     },
+     "file": "fuzzylogic.c",
+     "url": "https://github.com/josepablo-hub/portfolio/blob/main/projects/autonomous-mobile-robot-stm32/code/Drivers/FuzzyLogicControl/fuzzylogic.c",
+     "text": {
+      "de": "MATLAB-FIS von Hand in C umgesetzt: Zugehörigkeitsfunktionen, 9 Regeln pro Motor, Schwerpunkt-Defuzzifizierung.",
+      "en": "MATLAB FIS ported by hand to C: membership functions, 9 rules per motor, centroid defuzzification.",
+      "es": "FIS de MATLAB llevado a mano a C: funciones de pertenencia, 9 reglas por motor y defuzzificación por centroide."
+     }
+    },
+    {
+     "title": {
+      "de": "Sensorfusion (Madgwick)",
+      "en": "Sensor fusion (Madgwick)",
+      "es": "Fusión de sensores (Madgwick)"
+     },
+     "file": "kalmanfilter.c",
+     "url": "https://github.com/josepablo-hub/portfolio/blob/main/projects/autonomous-mobile-robot-stm32/code/Drivers/KalmanFilter/kalmanfilter.c",
+     "text": {
+      "de": "Quaternionen-Filter für Gyroskop, Beschleunigung und Magnetometer; liefert den Gierwinkel.",
+      "en": "Quaternion filter for gyroscope, accelerometer and magnetometer; provides the heading (yaw).",
+      "es": "Filtro de cuaterniones para giroscopio, acelerómetro y magnetómetro; entrega el yaw."
+     }
+    },
+    {
+     "title": {
+      "de": "IMU-Treiber MPU9250",
+      "en": "MPU9250 IMU driver",
+      "es": "Driver de la IMU MPU9250"
+     },
+     "file": "MPU9250.c",
+     "url": "https://github.com/josepablo-hub/portfolio/blob/main/projects/autonomous-mobile-robot-stm32/code/Drivers/MPU9250/MPU9250.c",
+     "text": {
+      "de": "Initialisierung und Auslesen des 9-Achsen-Sensors über I2C.",
+      "en": "Initialization and readout of the 9-axis sensor over I2C.",
+      "es": "Inicialización y lectura del sensor de 9 ejes por I2C."
+     }
+    },
+    {
+     "title": {
+      "de": "Hauptprogramm",
+      "en": "Main program",
+      "es": "Programa principal"
+     },
+     "file": "main.c",
+     "url": "https://github.com/josepablo-hub/portfolio/blob/main/projects/autonomous-mobile-robot-stm32/code/Core/Src/main.c",
+     "text": {
+      "de": "Regelschleife, Odometrie, Bluetooth-Befehle und Bahnen (3×3, 5×5, 7×7 m).",
+      "en": "Control loop, odometry, Bluetooth commands and paths (3×3, 5×5, 7×7 m).",
+      "es": "Lazo de control, odometría, comandos Bluetooth y trayectorias (3×3, 5×5, 7×7 m)."
+     }
+    }
+   ]
   },
   {
    "id": "thermal-energy-recovery-tractor-heating",
@@ -389,9 +475,9 @@
     "es": "Sistema térmico de dos cámaras con control analógico ON/OFF con histéresis hecho con amplificadores operacionales."
    },
    "long": {
-    "de": "Simuliert die Nutzung der Motorabwärme zur Beheizung einer Traktorkabine. Ein Heizwiderstand ersetzt den Motor, ein Lüfter überträgt die Wärme per Zwangskonvektion in eine zweite Kammer. Thermistor und LM35 werden mit Operationsverstärkern aufbereitet, zwei EIN/AUS-Regler mit Hysterese steuern Heizung und Belüftung. Die Schaltung wurde in LTspice simuliert und anschließend als Prototyp aufgebaut und getestet.",
-    "en": "Simulates recovering engine heat to warm a tractor cabin. A resistive heater stands in for the engine and a fan moves heat by forced convection into a second chamber. A thermistor and an LM35 are conditioned with op-amps, and two ON/OFF controllers with hysteresis regulate the heater and the ventilation. The circuit was simulated in LTspice and then built and tested as a physical prototype.",
-    "es": "Simula la recuperación del calor del motor para calentar la cabina de un tractor. Una resistencia hace de motor y un ventilador mueve el calor por convección forzada a una segunda cámara. Un termistor y un LM35 se acondicionan con amplificadores operacionales, y dos controles ON/OFF con histéresis regulan la resistencia y la ventilación. El circuito se simuló en LTspice y después se armó y probó como prototipo físico."
+    "de": "Teamprojekt (4 Studierende) am Tecnológico de Monterrey, Oktober 2025. Es simuliert, wie die Abwärme eines Traktormotors die Fahrerkabine beheizen kann: Ein Heizwiderstand ersetzt den Motor, ein Lüfter überträgt die Wärme per Zwangskonvektion in eine zweite, getrennte Kammer, die die Kabine darstellt.\n\nDie Regelung ist vollständig analog, ohne Mikrocontroller. Ein Thermistor und ein LM35 messen die Temperaturen; Operationsverstärker an ±15 V bereiten die Signale auf (das LM35-Signal wird um den Faktor 10 verstärkt, 100 kΩ / 10 kΩ, und im Pegel verschoben). Zwei EIN/AUS-Regler mit Hysterese (Hysteresebreite 10 V) arbeiten unabhängig: Der erste hält die Motorkammer im zulässigen Temperaturbereich, indem er den Heizwiderstand schaltet; der zweite schaltet den Lüfter abhängig von der Kabinentemperatur über einen IRFZ44N-MOSFET aus einer externen 9-V-Versorgung.\n\nMein Beitrag: Entwurf und Auslegung der Operationsverstärker-Schaltungen und deren Simulation in LTspice. Danach wurde das System als Prototyp aufgebaut und getestet.",
+    "en": "Team project (4 students) at Tecnológico de Monterrey, October 2025. It simulates how waste heat from a tractor engine can warm the operator cabin: a resistive heater stands in for the engine, and a fan moves the heat by forced convection into a second, separate chamber that represents the cabin.\n\nControl is fully analog, with no microcontroller. A thermistor and an LM35 measure the temperatures; op-amps on a ±15 V supply condition the signals (the LM35 signal is amplified by a factor of 10, 100 kΩ / 10 kΩ, and level-shifted). Two independent ON/OFF controllers with hysteresis (10 V hysteresis width) do the regulation: the first keeps the engine chamber within its allowed range by switching the heater, and the second switches the fan according to the cabin temperature through an IRFZ44N MOSFET from an external 9 V supply.\n\nMy contribution: I designed and configured the op-amp circuits and simulated them in LTspice. The system was then built and tested as a physical prototype.",
+    "es": "Proyecto en equipo (4 estudiantes) en el Tecnológico de Monterrey, octubre de 2025. Simula cómo el calor residual del motor de un tractor puede calentar la cabina del operador: una resistencia hace de motor y un ventilador lleva el calor por convección forzada a una segunda cámara separada que representa la cabina.\n\nEl control es completamente analógico, sin microcontrolador. Un termistor y un LM35 miden las temperaturas; amplificadores operacionales alimentados a ±15 V acondicionan las señales (la del LM35 se amplifica 10 veces, 100 kΩ / 10 kΩ, y se desplaza de nivel). Dos controles ON/OFF con histéresis (ancho de histéresis de 10 V) trabajan por separado: el primero mantiene la cámara del motor dentro de su rango encendiendo y apagando la resistencia, y el segundo activa el ventilador según la temperatura de la cabina mediante un MOSFET IRFZ44N alimentado con una fuente externa de 9 V.\n\nMi aporte: diseñé y configuré los circuitos con amplificadores operacionales y los simulé en LTspice. Después el sistema se armó y probó como prototipo físico."
    },
    "tags": [
     "Control",
@@ -428,9 +514,9 @@
     "es": "Portero interactivo con joystick, motor a pasos y pateo con solenoide, con piezas impresas en 3D."
    },
    "long": {
-    "de": "Interaktiver Torwart auf Basis eines Arduino Uno. Ein Joystick bewegt ihn über Treiber A4988 und Schrittmotor mit linearer Übersetzung entlang des Tors, Endschalter übernehmen die Referenzfahrt und eine Treiberschaltung löst den Schuss der Magnetspule aus. Die mechanischen Teile wurden in CAD konstruiert und 3D-gedruckt.",
-    "en": "Interactive goalkeeper built around an Arduino Uno. A joystick moves it along the goal via an A4988 driver and a stepper motor with linear transmission, limit switches handle homing, and a solenoid driver circuit triggers the kick. The mechanical parts were designed in CAD and 3D printed.",
-    "es": "Portero interactivo construido con un Arduino Uno. Un joystick lo mueve a lo largo de la portería mediante un driver A4988 y un motor a pasos con transmisión lineal, los finales de carrera hacen el homing y un circuito driver activa el pateo del solenoide. Las piezas mecánicas se diseñaron en CAD y se imprimieron en 3D."
+    "de": "Interaktiver, elektromechanischer Torwart auf Basis eines Arduino Uno: Der Spieler bewegt ihn mit einem Joystick seitlich entlang des Tors und löst mit einem Taster einen Schuss per Magnetspule aus, um Bälle abzuwehren. Das Projekt verbindet mechanische Konstruktion, Elektronik, Embedded-Programmierung und Rapid Prototyping.\n\nDer Arduino liest die analoge Joystick-Achse und erzeugt daraus Schritt- und Richtungssignale für den A4988-Treiber, der einen Schrittmotor mit linearer Übersetzung antreibt. Endschalter an beiden Seiten dienen der Referenzfahrt und begrenzen den Verfahrweg; eine eigene Treiberschaltung schaltet die Magnetspule. Gehäuse und Halterungen wurden in CAD konstruiert und 3D-gedruckt.\n\nMein Beitrag: CAD-Konstruktion des Magnetspulen-Gehäuses und des Steuerungsgehäuses, Integration der Elektronik, Arduino-Programmierung, Verdrahtung und Montage sowie Integration und Test des Gesamtsystems. Der fertige Prototyp bewegt sich stabil per Joystick, positioniert zuverlässig und löst den Schuss sicher aus.",
+    "en": "Interactive electromechanical goalkeeper built around an Arduino Uno: the player moves it sideways along the goal with a joystick and fires a solenoid kick with a push button to block shots. The project combines mechanical design, electronics, embedded programming and rapid prototyping.\n\nThe Arduino reads the joystick's analog axis and turns it into step and direction signals for an A4988 driver, which runs a stepper motor with a linear transmission. Limit switches on both sides are used for homing and to limit travel, and a dedicated driver circuit switches the solenoid. Enclosures and mounts were designed in CAD and 3D printed.\n\nMy contribution: CAD design of the solenoid housing and the controller enclosure, electronics integration, Arduino programming, wiring and assembly, and integration and testing of the complete system. The final prototype moves smoothly with the joystick, positions reliably and fires the kick consistently.",
+    "es": "Portero electromecánico interactivo construido con un Arduino Uno: el jugador lo mueve de lado a lado de la portería con un joystick y dispara un pateo con solenoide mediante un botón para bloquear tiros. El proyecto combina diseño mecánico, electrónica, programación embebida y prototipado rápido.\n\nEl Arduino lee el eje analógico del joystick y lo convierte en señales de paso y dirección para un driver A4988, que mueve un motor a pasos con transmisión lineal. Los finales de carrera en ambos lados sirven para el homing y limitan el recorrido, y un circuito driver propio activa el solenoide. Las carcasas y soportes se diseñaron en CAD y se imprimieron en 3D.\n\nMi aporte: diseño en CAD de la carcasa del solenoide y del gabinete del controlador, integración de la electrónica, programación del Arduino, cableado y ensamble, e integración y pruebas del sistema completo. El prototipo final se mueve de forma estable con el joystick, se posiciona con fiabilidad y patea de forma consistente."
    },
    "tags": [
     "Arduino",
