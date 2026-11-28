@@ -4,8 +4,6 @@
 
 Mechatronics Engineering student at Tecnológico de Monterrey, currently in a double degree in Smart Automation at Hochschule Harz (DAAD scholarship). Focus on industrial automation, PLCs, robotics, embedded systems and control.
 
-**Seeking an internship with thesis in Germany · available February – July 2027.**
-
 [![Portfolio screenshot](assets/screenshot.png)](https://josepablo-hub.github.io/portfolio/)
 
 📧 [paul.16rdzp@gmail.com](mailto:paul.16rdzp@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jos%C3%A9-pablo-rodr%C3%ADguez-pinal-837588326/) · [CV (DE)](assets/CV/CV_Jose_Pablo_Rodriguez_Pinal_DE_Komplett.pdf) · [CV (EN)](assets/CV/CV_Jose_Pablo_Rodriguez_Pinal_EN_Complete.pdf)
