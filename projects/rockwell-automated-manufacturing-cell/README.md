@@ -246,11 +246,10 @@ These variables allow production performance and potential bottlenecks to be mon
 
 This was a collaborative team project involving multiple automation subsystems and project teams.
 
-My specific contribution to the project included:
+I was part of the PLC team. Working together with my teammates, I was responsible for:
 
-- [ADD YOUR SPECIFIC CONTRIBUTION HERE]
-- [ADD YOUR SPECIFIC CONTRIBUTION HERE]
-- [ADD YOUR SPECIFIC CONTRIBUTION HERE]
+- Setting up the EtherNet/IP communication between the three controllers: the PLC of the first line, the PLC of the second line and the safety PLC.
+- Programming the line automation in ladder logic (Studio 5000).
 
 The project required coordination between the PLC, robotics, vision, safety, and manufacturing subsystems.
 
