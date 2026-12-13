@@ -596,7 +596,7 @@
    "video": null,
    "videos": [
     {
-     "id": "",
+     "id": "gm9V4RW28oE",
      "title": {
       "de": "Test: Anblasen des Sensors mit kalter Luft",
       "en": "Test: blowing cold air on the sensor",
@@ -604,7 +604,7 @@
      }
     },
     {
-     "id": "",
+     "id": "OF5wgVJZbY8",
      "title": {
       "de": "Drucken der Leiterbahnen mit dem Voltera V-One",
       "en": "Printing the traces with the Voltera V-One",
@@ -612,7 +612,7 @@
      }
     },
     {
-     "id": "",
+     "id": "cf2SfuJd_VI",
      "title": {
       "de": "Bohren der Anschlusspads mit dem Voltera V-One",
       "en": "Drilling the connector pads with the Voltera V-One",
