@@ -101,6 +101,21 @@
    "de": "Simulink",
    "en": "Simulink",
    "es": "Simulink"
+  },
+  "PCBDesign": {
+   "de": "Leiterplattendesign",
+   "en": "PCB design",
+   "es": "Diseño de PCB"
+  },
+  "Sensors": {
+   "de": "Sensorik",
+   "en": "Sensors",
+   "es": "Sensores"
+  },
+  "Microsystems": {
+   "de": "Mikrosysteme",
+   "en": "Microsystems",
+   "es": "Microsistemas"
   }
  },
  "certifications": [
@@ -494,6 +509,91 @@
    "presentation": "projects/thermal-energy-recovery-tractor-heating/presentation/Hysteresis Temperature Control Tractor.pdf",
    "code": null,
    "video": "jkZ1mvJy4gI"
+  },
+  {
+   "id": "pcb-pressure-sensor-board",
+   "title": {
+    "de": "Platine für Drucksensor (Insenso) mit NTC",
+    "en": "Pressure Sensor PCB (Insenso) with NTC",
+    "es": "PCB para sensor de presión (Insenso) con NTC"
+   },
+   "year": "2026",
+   "summary": {
+    "de": "Eigene Sensorplatine in Target3001! entworfen, mit Silbertinte auf dem Voltera V-One gedruckt und mit einem Arduino Due kalibriert und getestet.",
+    "en": "Own sensor board designed in Target3001!, printed with silver ink on a Voltera V-One, then calibrated and tested with an Arduino Due.",
+    "es": "Placa de sensores propia diseñada en Target3001!, impresa con tinta de plata en una Voltera V-One, y calibrada y probada con un Arduino Due."
+   },
+   "long": {
+    "de": "Teamprojekt (2 Studierende) im Labor „Leiterplattendrucker“ des Kurses Microsystems and Semiconductor Technologies an der Hochschule Harz, Dezember 2026. Ziel war es, die gesamte Prototyping-Kette einer kleinen Sensorplatine zu durchlaufen: Entwurf, Druck, Bestückung, Drahtbonden und Programmierung.\n\nDie Platine trägt einen piezoresistiven Drucksensor von Insenso (Serie IPD40–42). Er ist ein ungehäuster Silizium-Chip mit einer Wheatstone-Brücke auf einer dünnen Membran; Druck verstimmt die Brücke und erzeugt eine kleine Differenzspannung. Dazu kommen ein NTC-Thermistor (1 kΩ) im Spannungsteiler zur Temperaturmessung, eine LED als Betriebsanzeige und eine 9-polige Buchsenleiste. Die Leiterbahnen wurden mit leitfähiger Silbertinte gedruckt, die SMD-Bauteile von Hand platziert und im Reflow-Verfahren gelötet. Der Sensor-Chip wird per Thermosonic-Golddrahtbonden angeschlossen; dafür reichte die Laborzeit bei unserer Platine nicht, daher wurde für die Messungen eine fertige Platine mit demselben Sensor verwendet.\n\nAuf dem Arduino Due (3,3 V, 12-Bit-ADC) werden 256 Messwerte gemittelt und beide Sensoren mit einer Ein-Punkt-Kalibrierung bei Raumbedingungen (103 kPa und 23 °C) umgerechnet. Beim Drücken stieg der Messwert auf 112,5 kPa, beim Anblasen mit kalter Luft fiel die Temperatur deutlich ab.\n\nMein Beitrag: Ich habe die Platine in Target3001! von Grund auf entworfen (Schaltplan und Layout, Gerber-Export), sie gedruckt und bestückt sowie die Sensoren mit dem Arduino Due programmiert, kalibriert und getestet.",
+    "en": "Team project (2 students) in the PCB printer lab of the course Microsystems and Semiconductor Technologies at Hochschule Harz, December 2026. The goal was to go through the complete prototyping chain of a small sensor board: design, printing, assembly, wire bonding and programming.\n\nThe board carries an Insenso piezoresistive pressure sensor (IPD40–42 series). It is a bare silicon die with a Wheatstone bridge on a thin membrane; pressure unbalances the bridge and produces a small differential voltage. The board also has a 1 kΩ NTC thermistor in a voltage divider for temperature, an LED as power indicator and a 9-pin socket connector. The traces were printed with conductive silver ink, the SMD components were placed by hand and soldered by reflow. The sensor die is connected by thermosonic gold wire bonding; there was not enough lab time to bond it on our board, so the measurements were done with a finished board with the same sensor.\n\nOn the Arduino Due (3.3 V, 12-bit ADC) 256 samples are averaged and both sensors are converted with a one-point calibration at room conditions (103 kPa and 23 °C). Pressing the sensor raised the reading to 112.5 kPa, and blowing cold air on it gave a clear temperature drop.\n\nMy contribution: I designed the board from scratch in Target3001! (schematic, layout, Gerber export), printed and assembled it, and programmed, calibrated and tested the sensors with the Arduino Due.",
+    "es": "Proyecto en equipo (2 estudiantes) en el laboratorio de impresión de PCBs del curso Microsystems and Semiconductor Technologies en la Hochschule Harz, diciembre de 2026. El objetivo era recorrer toda la cadena de prototipado de una pequeña placa de sensores: diseño, impresión, ensamblaje, wire bonding y programación.\n\nLa placa lleva un sensor de presión piezorresistivo de Insenso (serie IPD40–42). Es un chip de silicio sin encapsular con un puente de Wheatstone sobre una membrana delgada; la presión desequilibra el puente y genera un pequeño voltaje diferencial. Además tiene un termistor NTC de 1 kΩ en un divisor de voltaje para medir temperatura, un LED indicador de encendido y un conector hembra de 9 pines. Las pistas se imprimieron con tinta conductiva de plata, los componentes SMD se colocaron a mano y se soldaron por reflow. El chip del sensor se conecta con wire bonding termosónico de hilo de oro; no alcanzó el tiempo del laboratorio para hacerlo en nuestra placa, así que las mediciones se hicieron con una placa ya terminada con el mismo sensor.\n\nEn el Arduino Due (3.3 V, ADC de 12 bits) se promedian 256 muestras y ambos sensores se convierten con una calibración de un punto en las condiciones del cuarto (103 kPa y 23 °C). Al presionar el sensor la lectura subió a 112.5 kPa, y al soplarle aire frío la temperatura bajó claramente.\n\nMi aporte: diseñé la placa desde cero en Target3001! (esquemático, layout y exportación Gerber), la imprimí y ensamblé, y programé, calibré y probé los sensores con el Arduino Due."
+   },
+   "tags": [
+    "PCBDesign",
+    "Electronics",
+    "Sensors",
+    "Microsystems",
+    "Arduino"
+   ],
+   "cover": "projects/pcb-pressure-sensor-board/photos/sensor-board-arduino-due.jpeg",
+   "photos": [
+    "projects/pcb-pressure-sensor-board/photos/sensor-board-arduino-due.jpeg",
+    "projects/pcb-pressure-sensor-board/photos/target3001-schematic.jpg",
+    "projects/pcb-pressure-sensor-board/photos/target3001-layout.jpg",
+    "projects/pcb-pressure-sensor-board/photos/pcb-printing-voltera.jpeg",
+    "projects/pcb-pressure-sensor-board/photos/pcb-drilling-voltera.jpeg",
+    "projects/pcb-pressure-sensor-board/photos/wire-bonding.jpeg",
+    "projects/pcb-pressure-sensor-board/photos/wire-bonding-close-up.jpeg",
+    "projects/pcb-pressure-sensor-board/photos/gold-bonding-wire.jpeg",
+    "projects/pcb-pressure-sensor-board/photos/sensor-board-close-up.jpeg",
+    "projects/pcb-pressure-sensor-board/photos/connection-diagram.png",
+    "projects/pcb-pressure-sensor-board/photos/test-blowing-cold-air.jpg",
+    "projects/pcb-pressure-sensor-board/photos/plot-pressure-test-1.png",
+    "projects/pcb-pressure-sensor-board/photos/plot-pressure-test-2.png",
+    "projects/pcb-pressure-sensor-board/photos/plot-temperature-at-rest.png",
+    "projects/pcb-pressure-sensor-board/photos/plot-temperature-cold-air.png"
+   ],
+   "report": "projects/pcb-pressure-sensor-board/final-report/PCB_Printer_Lab_Report.pdf",
+   "presentation": null,
+   "code": "https://github.com/josepablo-hub/portfolio/tree/main/projects/pcb-pressure-sensor-board/code",
+   "downloads": [
+    {
+     "k": "target",
+     "file": "projects/pcb-pressure-sensor-board/target3001/Break-OUT_Board_V4.T3001",
+     "download": true
+    }
+   ],
+   "codeHighlights": [
+    {
+     "title": {
+      "de": "Kalibrierung des Drucksensors",
+      "en": "Pressure sensor calibration",
+      "es": "Calibración del sensor de presión"
+     },
+     "file": "sensor_pcb_due.ino",
+     "url": "https://github.com/josepablo-hub/portfolio/blob/main/projects/pcb-pressure-sensor-board/code/sensor_pcb_due.ino",
+     "text": {
+      "de": "Ein-Punkt-Kalibrierung bei 103 kPa; Empfindlichkeit aus dem Datenblatt auf 3,3 V skaliert (0,66 mV/kPa); neue Referenz per Befehl „c“.",
+      "en": "One-point calibration at 103 kPa; sensitivity from the datasheet scaled to 3.3 V (0.66 mV/kPa); new reference with the command 'c'.",
+      "es": "Calibración de un punto a 103 kPa; sensibilidad de la datasheet escalada a 3.3 V (0.66 mV/kPa); nueva referencia con el comando 'c'."
+     }
+    },
+    {
+     "title": {
+      "de": "NTC-Temperatur (Beta-Gleichung)",
+      "en": "NTC temperature (Beta equation)",
+      "es": "Temperatura con NTC (ecuación Beta)"
+     },
+     "file": "sensor_pcb_due.ino",
+     "url": "https://github.com/josepablo-hub/portfolio/blob/main/projects/pcb-pressure-sensor-board/code/sensor_pcb_due.ino",
+     "text": {
+      "de": "Referenzpunkt 3,244 V = 23 °C; berechnet den NTC-Widerstand und daraus die Temperatur mit B = 3450 K.",
+      "en": "Reference point 3.244 V = 23 °C; computes the NTC resistance and then the temperature with B = 3450 K.",
+      "es": "Punto de referencia 3.244 V = 23 °C; calcula la resistencia del NTC y con ella la temperatura con B = 3450 K."
+     }
+    }
+   ],
+   "video": ""
   },
   {
    "id": "arduino-goalkeeper-robot",
