@@ -593,7 +593,33 @@
      }
     }
    ],
-   "video": ""
+   "video": null,
+   "videos": [
+    {
+     "id": "",
+     "title": {
+      "de": "Test: Anblasen des Sensors mit kalter Luft",
+      "en": "Test: blowing cold air on the sensor",
+      "es": "Prueba: soplando aire frío al sensor"
+     }
+    },
+    {
+     "id": "",
+     "title": {
+      "de": "Drucken der Leiterbahnen mit dem Voltera V-One",
+      "en": "Printing the traces with the Voltera V-One",
+      "es": "Impresión de las pistas con la Voltera V-One"
+     }
+    },
+    {
+     "id": "",
+     "title": {
+      "de": "Bohren der Anschlusspads mit dem Voltera V-One",
+      "en": "Drilling the connector pads with the Voltera V-One",
+      "es": "Perforado de los pads del conector con la Voltera V-One"
+     }
+    }
+   ]
   },
   {
    "id": "arduino-goalkeeper-robot",

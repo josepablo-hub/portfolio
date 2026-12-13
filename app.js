@@ -123,7 +123,7 @@ function cards() {
 }
 
 function detail(p) {
-  const vids = p.videos && p.videos.length ? p.videos : (p.video ? [{ id: p.video }] : []);
+  const vids = (p.videos && p.videos.length ? p.videos : (p.video ? [{ id: p.video }] : [])).filter(v => v.id);
   const vid = vids.length
     ? vids.map(v => `${v.title ? `<p style="margin:16px 0 8px;font-weight:600">${v.title[lang]}</p>` : ''}<iframe class="vid" src="https://www.youtube.com/embed/${v.id}" allowfullscreen loading="lazy"></iframe>`).join('')
     : `<div class="soon">${t('soon')}</div>`;
