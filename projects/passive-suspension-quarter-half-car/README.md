@@ -4,7 +4,7 @@ Mathematical modeling and simulation of a **passive vehicle suspension** with a 
 
 The project studies how the vertical position and the pitch of a car body respond to changes in road height, such as driving over a speed bump.
 
-![Half-car model sketch](photos/half-car-suspension-sketch.jpg)
+![Quarter-car suspension model](photos/quarter-car-suspension-cover.png)
 
 ---
 
@@ -173,8 +173,8 @@ All four methods gave the same position, velocity and acceleration responses.
 
 | Folder | Content |
 | --- | --- |
-| `final-report/` | Team report (quarter-car and half-car) and individual quarter-car report |
-| `presentation/` | Final presentation |
+| `final-report/` | Team report (quarter-car and half-car) and individual quarter-car report, each in Spanish (original), English and German |
+| `presentation/` | Final presentation in Spanish (original) and English |
 | `code/half-car/` | Simulink model `half_car_ride_model.slx` (R2023a) and the speed-sweep script |
 | `code/quarter-car/` | MATLAB scripts for the individual quarter-car simulation (transfer function, `ode45`, state space) |
 | `photos/` | Diagrams, Simulink models and result plots |

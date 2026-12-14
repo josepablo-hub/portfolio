@@ -122,6 +122,8 @@ function cards() {
     </a>`).join('') : `<p>${t('none')}</p>`;
 }
 
+const byLang = v => (v && typeof v === 'object') ? (v[lang] || v.en || v.es) : v;
+
 function detail(p) {
   const vids = (p.videos && p.videos.length ? p.videos : (p.video ? [{ id: p.video }] : [])).filter(v => v.id);
   const vid = vids.length
@@ -135,14 +137,14 @@ function detail(p) {
     <div>${p.tags.map(tg).join('')}</div>
     <div class="long" style="margin-top:14px">${(p.long || p.summary)[lang].split('\n\n').map(x => `<p>${x}</p>`).join('')}</div>
     <div style="margin:18px 0">
-      ${p.report ? `<a class="btn p" href="${u(p.report)}" target="_blank">${t('report')}</a>` : ''}
-      ${p.presentation ? `<a class="btn" href="${u(p.presentation)}" target="_blank">${t('pres')}</a>` : ''}
+      ${p.report ? `<a class="btn p" href="${u(byLang(p.report))}" target="_blank">${t('report')}</a>` : ''}
+      ${p.presentation ? `<a class="btn" href="${u(byLang(p.presentation))}" target="_blank">${t('pres')}</a>` : ''}
       ${p.code ? `<a class="btn" href="${p.code}" target="_blank">${t('code')}</a>` : ''}
       ${p.cad ? `<a class="btn" href="${p.cad}" target="_blank">${t('cad')}</a>` : ''}
-      ${(p.downloads || []).map(d => `<a class="btn" href="${u(d.file)}" ${d.download ? 'download' : 'target="_blank"'}>${t(d.k)}</a>`).join('')}
+      ${(p.downloads || []).map(d => `<a class="btn" href="${u(byLang(d.file))}" ${d.download ? 'download' : 'target="_blank"'}>${t(d.k)}</a>`).join('')}
     </div>
     ${p.codeHighlights ? `<h2>${t('hl')}</h2><div class="hl">${p.codeHighlights.map(h => `<a href="${h.url}" target="_blank"><b>${h.title[lang]}</b><code>${h.file}</code><small>${h.text[lang]}</small></a>`).join('')}</div>` : ''}
-    <h2>${vids.length > 1 ? t('videos') : t('video')}</h2>${vid}
+    ${p.noVideo ? '' : `<h2>${vids.length > 1 ? t('videos') : t('video')}</h2>${vid}`}
     <h2>${t('photos')}</h2>
     <div class="gal">${p.photos.map(f => `<a href="${u(f)}" target="_blank"><img loading="lazy" src="${u(f)}" alt=""></a>`).join('')}</div>
   </div>

@@ -717,8 +717,9 @@
     "Simulink",
     "Simulation"
    ],
-   "cover": "projects/passive-suspension-quarter-half-car/photos/half-car-suspension-sketch.jpg",
+   "cover": "projects/passive-suspension-quarter-half-car/photos/quarter-car-suspension-cover.png",
    "photos": [
+    "projects/passive-suspension-quarter-half-car/photos/quarter-car-suspension-cover.png",
     "projects/passive-suspension-quarter-half-car/photos/half-car-suspension-sketch.jpg",
     "projects/passive-suspension-quarter-half-car/photos/half-car-model-parameters.jpg",
     "projects/passive-suspension-quarter-half-car/photos/quarter-car-diagram.png",
@@ -734,8 +735,16 @@
     "projects/passive-suspension-quarter-half-car/photos/quarter-car-simulink.png",
     "projects/passive-suspension-quarter-half-car/photos/quarter-car-state-space-response.png"
    ],
-   "report": "projects/passive-suspension-quarter-half-car/final-report/Passive Suspension Quarter and Half Car Report.pdf",
-   "presentation": "projects/passive-suspension-quarter-half-car/presentation/Passive Suspension Final Presentation.pdf",
+   "report": {
+    "de": "projects/passive-suspension-quarter-half-car/final-report/Passive Suspension Report DE.pdf",
+    "en": "projects/passive-suspension-quarter-half-car/final-report/Passive Suspension Report EN.pdf",
+    "es": "projects/passive-suspension-quarter-half-car/final-report/Passive Suspension Report ES.pdf"
+   },
+   "presentation": {
+    "de": "projects/passive-suspension-quarter-half-car/presentation/Passive Suspension Presentation EN.pdf",
+    "en": "projects/passive-suspension-quarter-half-car/presentation/Passive Suspension Presentation EN.pdf",
+    "es": "projects/passive-suspension-quarter-half-car/presentation/Passive Suspension Presentation ES.pdf"
+   },
    "code": "https://github.com/josepablo-hub/portfolio/tree/main/projects/passive-suspension-quarter-half-car/code",
    "downloads": [
     {
@@ -745,11 +754,16 @@
     },
     {
      "k": "qreport",
-     "file": "projects/passive-suspension-quarter-half-car/final-report/Quarter Car Model Individual Report.pdf",
+     "file": {
+      "de": "projects/passive-suspension-quarter-half-car/final-report/Quarter Car Individual Report DE.pdf",
+      "en": "projects/passive-suspension-quarter-half-car/final-report/Quarter Car Individual Report EN.pdf",
+      "es": "projects/passive-suspension-quarter-half-car/final-report/Quarter Car Individual Report ES.pdf"
+     },
      "download": false
     }
    ],
-   "video": null
+   "video": null,
+   "noVideo": true
   }
  ],
  "experience": [
