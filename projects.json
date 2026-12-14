@@ -692,6 +692,64 @@
    "presentation": null,
    "code": "https://github.com/josepablo-hub/portfolio/tree/main/projects/project-01-inverted-pendulum/code",
    "video": "h135pAwO4UE"
+  },
+  {
+   "id": "passive-suspension-quarter-half-car",
+   "title": {
+    "de": "Passive Fahrwerksmodellierung – Viertel- und Halbfahrzeugmodell",
+    "en": "Passive Suspension Modeling – Quarter-Car & Half-Car",
+    "es": "Modelado de suspensión pasiva – ¼ y ½ de vehículo"
+   },
+   "year": "2025",
+   "summary": {
+    "de": "Viertel- und Halbfahrzeugmodell einer passiven Federung mit Übertragungsfunktion und Zustandsraum, simuliert in MATLAB/Simulink beim Überfahren einer Bodenschwelle.",
+    "en": "Quarter-car and half-car models of a passive suspension with transfer functions and state space, simulated in MATLAB/Simulink driving over a speed bump.",
+    "es": "Modelos de ¼ y ½ de vehículo de una suspensión pasiva con función de transferencia y espacio de estados, simulados en MATLAB/Simulink al pasar un tope."
+   },
+   "long": {
+    "de": "Teamprojekt im Kurs Modellierung und Automatisierung am Tecnológico de Monterrey (Juli–August 2025). Als Teamleiter war ich hauptsächlich für die mathematische Modellierung, die Zustandsraumdarstellung und die Simulation in MATLAB/Simulink verantwortlich. Das Viertelfahrzeugmodell (2 Freiheitsgrade, aufgebaute und ungefederte Masse) wurde mit den Newtonschen Gesetzen hergeleitet und als Übertragungsfunktion dargestellt; das Halbfahrzeugmodell ergänzt den Nickwinkel der Karosserie und zwei Räder und wurde im Zustandsraum beschrieben.\n\nDie Parameter basieren auf einem BMW X5 xDrive30d (G05). In Simulink wurde das Überfahren einer Bodenschwelle von 25 cm × 30 cm bei verschiedenen Geschwindigkeiten simuliert: Der maximale Karosseriehub liegt bei etwa 0,067 m bei 20 km/h, sinkt bis 30 km/h deutlich und bleibt danach nahezu konstant. Alle Signale (Schwerpunktlage, Radpositionen, Nickwinkel) klingen nach etwa 30 s ohne Resonanz ab. Zusätzlich habe ich einzeln ein Viertelfahrzeug mit vier Methoden simuliert: Übertragungsfunktion, Simulink, ode45 und Zustandsraum.",
+    "en": "Team project for the course Modeling and Automation at Tecnológico de Monterrey (July–August 2025). As team leader, I was mainly responsible for the mathematical modeling, the state-space representation and the simulation in MATLAB/Simulink. The quarter-car model (2 DOF, sprung and unsprung mass) was derived with Newton's laws and expressed as a transfer function; the half-car model adds the body pitch angle and two wheels and was described in state space.\n\nThe parameters are based on a BMW X5 xDrive30d (G05). Simulink simulated the car driving over a 25 cm × 30 cm bump at different speeds: the maximum body bounce is about 0.067 m at 20 km/h, drops sharply up to 30 km/h and then stays nearly constant. All signals (body center position, wheel positions, pitch angle) settle after about 30 s with no resonance. Individually, I also simulated a quarter-car with four methods: transfer function, Simulink, ode45 and state space.",
+    "es": "Proyecto en equipo de la materia Modelación y Automatización del Tecnológico de Monterrey (julio–agosto 2025). Como team leader, me encargué principalmente del modelado matemático, la representación en espacio de estados y la simulación en MATLAB/Simulink. El modelo de ¼ de vehículo (2 grados de libertad, masa suspendida y no suspendida) se obtuvo con las leyes de Newton y se expresó como función de transferencia; el modelo de ½ vehículo agrega el ángulo de cabeceo de la carrocería y dos ruedas, y se describió en espacio de estados.\n\nLos parámetros se basan en un BMW X5 xDrive30d (G05). En Simulink se simuló el paso por un tope de 25 cm × 30 cm a distintas velocidades: el rebote máximo de la carrocería es de unos 0.067 m a 20 km/h, baja fuertemente hasta 30 km/h y después se mantiene casi constante. Todas las señales (centro de masa, posición de cada rueda, cabeceo) se estabilizan alrededor del segundo 30 sin resonancia. De forma individual también simulé un cuarto de vehículo por cuatro métodos: función de transferencia, Simulink, ode45 y espacio de estados."
+   },
+   "tags": [
+    "Control",
+    "StateSpace",
+    "Simulink",
+    "Simulation"
+   ],
+   "cover": "projects/passive-suspension-quarter-half-car/photos/half-car-suspension-sketch.jpg",
+   "photos": [
+    "projects/passive-suspension-quarter-half-car/photos/half-car-suspension-sketch.jpg",
+    "projects/passive-suspension-quarter-half-car/photos/half-car-model-parameters.jpg",
+    "projects/passive-suspension-quarter-half-car/photos/quarter-car-diagram.png",
+    "projects/passive-suspension-quarter-half-car/photos/half-car-diagram.png",
+    "projects/passive-suspension-quarter-half-car/photos/simulink-half-car-model.png",
+    "projects/passive-suspension-quarter-half-car/photos/simulink-half-car-subsystem.png",
+    "projects/passive-suspension-quarter-half-car/photos/matlab-function-half-car-equations.png",
+    "projects/passive-suspension-quarter-half-car/photos/max-bounce-vs-speed.png",
+    "projects/passive-suspension-quarter-half-car/photos/body-center-position-xc.png",
+    "projects/passive-suspension-quarter-half-car/photos/wheel-positions-x1-x2.png",
+    "projects/passive-suspension-quarter-half-car/photos/pitch-angle.png",
+    "projects/passive-suspension-quarter-half-car/photos/quarter-car-step-response.png",
+    "projects/passive-suspension-quarter-half-car/photos/quarter-car-simulink.png",
+    "projects/passive-suspension-quarter-half-car/photos/quarter-car-state-space-response.png"
+   ],
+   "report": "projects/passive-suspension-quarter-half-car/final-report/Passive Suspension Quarter and Half Car Report.pdf",
+   "presentation": "projects/passive-suspension-quarter-half-car/presentation/Passive Suspension Final Presentation.pdf",
+   "code": "https://github.com/josepablo-hub/portfolio/tree/main/projects/passive-suspension-quarter-half-car/code",
+   "downloads": [
+    {
+     "k": "simulink",
+     "file": "projects/passive-suspension-quarter-half-car/code/half-car/half_car_ride_model.slx",
+     "download": true
+    },
+    {
+     "k": "qreport",
+     "file": "projects/passive-suspension-quarter-half-car/final-report/Quarter Car Model Individual Report.pdf",
+     "download": false
+    }
+   ],
+   "video": null
   }
  ],
  "experience": [

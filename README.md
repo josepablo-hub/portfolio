@@ -20,6 +20,7 @@ Mechatronics Engineering student at Tecnológico de Monterrey, currently in a do
 | Thermal Energy Recovery for Tractor Cab Heating | Analog op-amp signal conditioning, hysteresis control, LTspice | [thermal-energy-recovery-tractor-heating](projects/thermal-energy-recovery-tractor-heating) |
 | Arduino Goalkeeper Robot | Stepper + A4988, solenoid kick, 3D-printed parts | [arduino-goalkeeper-robot](projects/arduino-goalkeeper-robot) |
 | Rotary Inverted Pendulum | State feedback, pole placement, Quanser QUBE Servo 3 | [project-01-inverted-pendulum](projects/project-01-inverted-pendulum) |
+| Passive Suspension Modeling – Quarter-Car & Half-Car | Transfer functions, state space, MATLAB/Simulink, speed-bump simulation | [passive-suspension-quarter-half-car](projects/passive-suspension-quarter-half-car) |
 
 Each project folder contains its README, photos and, where available, the final report, presentation, code and CAD files.
 
